@@ -1,0 +1,38 @@
+
+<template>
+    <lightning-card title="Case SLA Monitor" icon-name="standard:case">
+        <div class="slds-p-around_medium">
+
+            <template if:true={isLoading}>
+                <lightning-spinner
+                    alternative-text="Loading cases"
+                    size="medium">
+                </lightning-spinner>
+            </template>
+
+            <template if:true={hasError}>
+                <div class="slds-text-color_error">
+                    Unable to load Cases. Please contact your administrator.
+                </div>
+            </template>
+
+            <template if:true={hasCases}>
+                <lightning-datatable
+                    key-field="Id"
+                    data={cases}
+                    columns={columns}
+                    hide-checkbox-column>
+                </lightning-datatable>
+            </template>
+
+            <template if:false={isLoading}>
+                <template if:false={hasCases}>
+                    <template if:false={hasError}>
+                        <p>No Cases found.</p>
+                    </template>
+                </template>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resolved_At__c</fullName>
+    <description>Date and time when the support ticket was successfully resolved.</description>
+    <inlineHelpText>Records the timestamp when the case is marked as resolved.</inlineHelpText>
+    <label>Resolved At</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>
